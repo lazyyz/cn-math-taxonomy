@@ -11345,7 +11345,8 @@
     "explanation": "比 12 多 5，用加法：12＋5＝17。",
     "verify": "12+5",
     "id": "cnm_p218_q1",
-    "topicId": "cnm_p218"
+    "topicId": "cnm_p218",
+    "figure": "/assets/fig/cnm_p218_q1.webp"
   },
   {
     "difficulty": "basic",
@@ -11355,7 +11356,8 @@
     "explanation": "比 40 少 8，用减法：40－8＝32。",
     "verify": "40-8",
     "id": "cnm_p218_q2",
-    "topicId": "cnm_p218"
+    "topicId": "cnm_p218",
+    "figure": "/assets/fig/cnm_p218_q2.webp"
   },
   {
     "difficulty": "standard",
@@ -32392,7 +32394,8 @@
       }
     ],
     "answer": "C",
-    "explanation": "塔高=60×tan30°=60×√3/3=20√3（m）。"
+    "explanation": "塔高=60×tan30°=60×√3/3=20√3（m）。",
+    "figure": "/assets/fig/cnm_279_q1.webp"
   },
   {
     "id": "cnm_279_q2",
@@ -33245,7 +33248,8 @@
     "prompt": "某建筑模型按 1∶100 的比例制作，模型高 0.35 m，则实际建筑高多少 m？",
     "answer": "35",
     "explanation": "实际高度=模型高度×100=0.35×100=35 m。",
-    "verify": "Fraction(35,100)*100"
+    "verify": "Fraction(35,100)*100",
+    "figure": "/assets/fig/cnm_291_q1.webp"
   },
   {
     "id": "cnm_291_q2",
@@ -33303,7 +33307,8 @@
     "prompt": "建筑模型与实物按 1∶100 的比例制作，模型的体积为 0.02 m³，则实际建筑的体积是多少 m³？",
     "answer": "20000",
     "explanation": "线段比 1:100，体积比为 1:100³=1:1000000，实际体积=0.02×1000000=20000 m³。",
-    "verify": "Fraction(2,100)*100**3"
+    "verify": "Fraction(2,100)*100**3",
+    "figure": "/assets/fig/cnm_291_q5.webp"
   },
   {
     "id": "cnm_292_q1",
@@ -53905,7 +53910,8 @@
     ],
     "answer": "D",
     "explanation": "文字写的是 red。",
-    "verify": "\"红色\""
+    "verify": "\"红色\"",
+    "figure": "/assets/fig/cne_p012_q3.webp"
   },
   {
     "id": "cne_p012_q4",
@@ -54465,7 +54471,8 @@
     ],
     "answer": "A",
     "explanation": "表示鸟的单词是 bird。",
-    "verify": "\"bird\""
+    "verify": "\"bird\"",
+    "figure": "/assets/fig/cne_p017_q3.webp"
   },
   {
     "id": "cne_p017_q4",
@@ -54549,7 +54556,8 @@
     ],
     "answer": "A",
     "explanation": "duck 是鸭子。",
-    "verify": "\"鸭子\""
+    "verify": "\"鸭子\"",
+    "figure": "/assets/fig/cne_p018_q2.webp"
   },
   {
     "id": "cne_p018_q3",
@@ -57257,7 +57265,8 @@
     ],
     "answer": "C",
     "explanation": "pig 是猪。",
-    "verify": "\"猪\""
+    "verify": "\"猪\"",
+    "figure": "/assets/fig/cne_p042_q4.webp"
   },
   {
     "id": "cne_p043_q1",
@@ -66363,7 +66372,8 @@
     ],
     "answer": "A",
     "explanation": "表示植物的单词是 plant。",
-    "verify": "\"plant\""
+    "verify": "\"plant\"",
+    "figure": "/assets/fig/cne_p125_q3.webp"
   },
   {
     "id": "cne_p125_q4",
@@ -66681,7 +66691,8 @@
     ],
     "answer": "D",
     "explanation": "beside the clock 是在时钟旁边。",
-    "verify": "\"在时钟旁边\""
+    "verify": "\"在时钟旁边\"",
+    "figure": "/assets/fig/cne_p128_q3.webp"
   },
   {
     "id": "cne_p128_q4",
@@ -103517,7 +103528,8 @@
     ],
     "answer": "C",
     "explanation": "castle 的意思是城堡。",
-    "verify": "\"castle\""
+    "verify": "\"castle\"",
+    "figure": "/assets/fig/cne_h017_q1.webp"
   },
   {
     "id": "cne_h017_q2",
@@ -107437,7 +107449,8 @@
     ],
     "answer": "B",
     "explanation": "wildlife 的意思是野生动物。",
-    "verify": "\"wildlife\""
+    "verify": "\"wildlife\"",
+    "figure": "/assets/fig/cne_h052_q1.webp"
   },
   {
     "id": "cne_h052_q2",
@@ -127569,7 +127582,8 @@
     ],
     "answer": "D",
     "explanation": "tower 的意思是塔。",
-    "verify": "\"tower\""
+    "verify": "\"tower\"",
+    "figure": "/assets/fig/cne_h231_q4.webp"
   },
   {
     "id": "cne_h232_q1",
@@ -147464,7 +147478,8 @@
     ],
     "answer": "B",
     "explanation": "避雷针尖端附近电场很强，会不断向空中放电，中和云层中的电荷，并通过导线把电荷导入大地，从而保护建筑物。",
-    "verify": "\"尖端放电，使云层的电荷不断被导入大地\""
+    "verify": "\"尖端放电，使云层的电荷不断被导入大地\"",
+    "figure": "/assets/fig/cnp_h057_q2.webp"
   },
   {
     "id": "cnp_h057_q3",
@@ -150348,7 +150363,8 @@
     "prompt": "质量为 60 kg 的建筑工人不慎从高处跌下，自由下落 5 m 时安全带被拉直，之后又经 1.5 s 速度减为零。g 取 10 m/s²，安全带对人的平均作用力（竖直向上）大小是多少 N？（只填数值）",
     "answer": "1000",
     "explanation": "拉直瞬间速度 v = √(2gh) = 10 m/s。取向上为正，对缓冲过程用动量定理：(F − mg)t = 0 − (−mv)，F = mg + mv/t = 600 + 60×10/1.5 = 1000 N。若忽略重力只算 mv/t，会得到 400 N。",
-    "verify": "round(60*10+60*sqrt(2*10*5)/1.5,6)"
+    "verify": "round(60*10+60*sqrt(2*10*5)/1.5,6)",
+    "figure": "/assets/fig/cnp_h092_q4.webp"
   },
   {
     "id": "cnp_h093_q1",
@@ -164236,7 +164252,8 @@
     ],
     "answer": "C",
     "explanation": "他从前胆子很小很小，天一黑就不敢往外瞧。",
-    "verify": "\"胆子很小，天一黑就不敢往外瞧\""
+    "verify": "\"胆子很小，天一黑就不敢往外瞧\"",
+    "figure": "/assets/fig/cnc_p057_q1.webp"
   },
   {
     "id": "cnc_p057_q2",
@@ -166197,7 +166214,8 @@
     ],
     "answer": "B",
     "explanation": "他扔了西瓜去追兔子。兔子跑进树林，没有被他抓住。",
-    "verify": "\"扔掉西瓜，去追兔子\""
+    "verify": "\"扔掉西瓜，去追兔子\"",
+    "figure": "/assets/fig/cnc_p074_q3.webp"
   },
   {
     "id": "cnc_p074_q4",
@@ -166421,7 +166439,8 @@
     ],
     "answer": "D",
     "explanation": "啄木鸟捉的是树干里的害虫，所以帮不了棉花姑娘。",
-    "verify": "\"树干里的害虫\""
+    "verify": "\"树干里的害虫\"",
+    "figure": "/assets/fig/cnc_p076_q3.webp"
   },
   {
     "id": "cnc_p076_q4",
@@ -169027,7 +169046,8 @@
     ],
     "answer": "D",
     "explanation": "维吾尔族老乡的院子里，五月杏子熟，七八月葡萄熟。",
-    "verify": "\"五月有杏子，七八月葡萄熟了\""
+    "verify": "\"五月有杏子，七八月葡萄熟了\"",
+    "figure": "/assets/fig/cnc_p099_q4.webp"
   },
   {
     "id": "cnc_p100_q1",
@@ -169111,7 +169131,8 @@
     ],
     "answer": "D",
     "explanation": "翘起的椅背像小猫的尾巴。这是在打比方。",
-    "verify": "\"小猫\""
+    "verify": "\"小猫\"",
+    "figure": "/assets/fig/cnc_p100_q3.webp"
   },
   {
     "id": "cnc_p100_q4",
@@ -169195,7 +169216,8 @@
     ],
     "answer": "D",
     "explanation": "小鸟飞过一百多里，说天无边无际，大得很哪。",
-    "verify": "\"无边无际，大得很\""
+    "verify": "\"无边无际，大得很\"",
+    "figure": "/assets/fig/cnc_p101_q2.webp"
   },
   {
     "id": "cnc_p101_q3",
@@ -169335,7 +169357,8 @@
     ],
     "answer": "B",
     "explanation": "它一直说明天再做，寒冬夜里终于冻死在崖缝里。",
-    "verify": "\"冬天的夜里冻死了\""
+    "verify": "\"冬天的夜里冻死了\"",
+    "figure": "/assets/fig/cnc_p102_q3.webp"
   },
   {
     "id": "cnc_p102_q4",
@@ -171128,7 +171151,8 @@
     ],
     "answer": "B",
     "explanation": "要照着图写浇花，不能改成另一件相反的事。",
-    "verify": "\"他小心地把水浇在花根上。\""
+    "verify": "\"他小心地把水浇在花根上。\"",
+    "figure": "/assets/fig/cnc_p118_q3.webp"
   },
   {
     "id": "cnc_p118_q4",
@@ -171968,7 +171992,8 @@
     ],
     "answer": "C",
     "explanation": "题目就是「雷锋叔叔，你在哪里」。他们沿着小溪和小路去找。",
-    "verify": "\"雷锋叔叔\""
+    "verify": "\"雷锋叔叔\"",
+    "figure": "/assets/fig/cnc_p125_q1.webp"
   },
   {
     "id": "cnc_p125_q2",
@@ -173032,7 +173057,8 @@
     ],
     "answer": "B",
     "explanation": "彩色的梦里有葱郁的森林，小朋友在那里快乐地玩。",
-    "verify": "\"在树林里唱歌、做游戏\""
+    "verify": "\"在树林里唱歌、做游戏\"",
+    "figure": "/assets/fig/cnc_p134_q3.webp"
   },
   {
     "id": "cnc_p134_q4",
@@ -174684,7 +174710,8 @@
     ],
     "answer": "D",
     "explanation": "小兔子、小羊他们的耳朵都是竖着的，就说大象的耳朵一定有毛病。",
-    "verify": "\"他们觉得耳朵应该竖着\""
+    "verify": "\"他们觉得耳朵应该竖着\"",
+    "figure": "/assets/fig/cnc_p149_q2.webp"
   },
   {
     "id": "cnc_p149_q3",
@@ -174992,7 +175019,8 @@
     ],
     "answer": "B",
     "explanation": "别的昆虫在花间飞来飞去，小毛虫却爬得很慢，它们笑它。",
-    "verify": "\"觉得它又慢又什么也不会\""
+    "verify": "\"觉得它又慢又什么也不会\"",
+    "figure": "/assets/fig/cnc_p152_q1.webp"
   },
   {
     "id": "cnc_p152_q2",
@@ -178128,7 +178156,8 @@
     ],
     "answer": "B",
     "explanation": "母亲告诉「我」，那只彩色的鸟是翠鸟。",
-    "verify": "\"翠鸟\""
+    "verify": "\"翠鸟\"",
+    "figure": "/assets/fig/cnc_p180_q1.webp"
   },
   {
     "id": "cnc_p180_q2",
@@ -178156,7 +178185,8 @@
     ],
     "answer": "C",
     "explanation": "作者看见它的羽毛是翠绿的，翅膀带一点蓝色，还有一张红色的长嘴。",
-    "verify": "\"羽毛的颜色和红色的长嘴\""
+    "verify": "\"羽毛的颜色和红色的长嘴\"",
+    "figure": "/assets/fig/cnc_p180_q2.webp"
   },
   {
     "id": "cnc_p180_q3",
@@ -185100,7 +185130,8 @@
     ],
     "answer": "A",
     "explanation": "鸟倦、驮着斜阳、掉在江上，芦苇也妆成一瞬的红颜。剪秋罗是《花牛歌》。",
-    "verify": "\"尽管倦了，还驮着斜阳回去，双翅一翻把斜阳掉在江上\""
+    "verify": "\"尽管倦了，还驮着斜阳回去，双翅一翻把斜阳掉在江上\"",
+    "figure": "/assets/fig/cnc_p242_q2.webp"
   },
   {
     "id": "cnc_p242_q3",
@@ -191624,7 +191655,8 @@
     ],
     "answer": "D",
     "explanation": "小猫腿脚还站不稳，却已经把院子里的东西都当成玩具。",
-    "verify": "\"鸡毛、线团，什么都玩\""
+    "verify": "\"鸡毛、线团，什么都玩\"",
+    "figure": "/assets/fig/cnc_p300_q3.webp"
   },
   {
     "id": "cnc_p300_q4",
@@ -194396,7 +194428,8 @@
     ],
     "answer": "D",
     "explanation": "朋友送来时，它们先是躲在笼子里。亲近是后来慢慢发生的。",
-    "verify": "\"怕人，只在笼子里活动\""
+    "verify": "\"怕人，只在笼子里活动\"",
+    "figure": "/assets/fig/cnc_p325_q2.webp"
   },
   {
     "id": "cnc_p325_q3",
@@ -195544,7 +195577,8 @@
     ],
     "answer": "C",
     "explanation": "鸟儿说大祸要来。他催乡亲搬家，别人却不信。",
-    "verify": "\"大山要崩塌，洪水要来，村庄会淹没\""
+    "verify": "\"大山要崩塌，洪水要来，村庄会淹没\"",
+    "figure": "/assets/fig/cnc_p335_q3.webp"
   },
   {
     "id": "cnc_p335_q4",
@@ -208200,7 +208234,8 @@
     ],
     "answer": "D",
     "explanation": "拉绳，竹匾才落下。钢叉是看瓜刺猹用的。",
-    "verify": "\"远远地看着，等到鸟落到秕谷上再拉绳\""
+    "verify": "\"远远地看着，等到鸟落到秕谷上再拉绳\"",
+    "figure": "/assets/fig/cnc_p448_q3.webp"
   },
   {
     "id": "cnc_p448_q4",
@@ -213714,7 +213749,8 @@
     "explanation": "飞来了要用加法：6＋3＝9。",
     "verify": "6+3",
     "id": "cnm_p253_q1",
-    "topicId": "cnm_p253"
+    "topicId": "cnm_p253",
+    "figure": "/assets/fig/cnm_p253_q1.webp"
   },
   {
     "difficulty": "basic",
@@ -213839,7 +213875,8 @@
     "explanation": "长方体、正方体有平平的面，能稳稳地叠。",
     "verify": "'长方体和正方体'",
     "id": "cnm_p254_q3",
-    "topicId": "cnm_p254"
+    "topicId": "cnm_p254",
+    "figure": "/assets/fig/cnm_p254_q3.webp"
   },
   {
     "difficulty": "challenge",
@@ -214873,7 +214910,8 @@
     "explanation": "8－3＝5。",
     "verify": "8-3",
     "id": "cnm_p272_q2",
-    "topicId": "cnm_p272"
+    "topicId": "cnm_p272",
+    "figure": "/assets/fig/cnm_p272_q2.webp"
   },
   {
     "difficulty": "standard",
@@ -218305,7 +218343,8 @@
     ],
     "answer": "C",
     "explanation": "pick vegetables。",
-    "verify": "\"pick vegetables\""
+    "verify": "\"pick vegetables\"",
+    "figure": "/assets/fig/cne_p232_q3.webp"
   },
   {
     "id": "cne_p232_q4",
@@ -221749,7 +221788,8 @@
     ],
     "answer": "C",
     "explanation": "玩设施要排队、轮流玩，不能插队，也不能影响别人。",
-    "verify": "\"排到队伍后面，等轮到自己\""
+    "verify": "\"排到队伍后面，等轮到自己\"",
+    "figure": "/assets/fig/cnd_p012_q2.webp"
   },
   {
     "id": "cnd_p012_q3",
@@ -223513,7 +223553,8 @@
     ],
     "answer": "D",
     "explanation": "小学生要做力所能及又安全的家务，带刀、火、电的事不能自己做。",
-    "verify": "\"摆碗筷、擦桌子\""
+    "verify": "\"摆碗筷、擦桌子\"",
+    "figure": "/assets/fig/cnd_p028_q1.webp"
   },
   {
     "id": "cnd_p028_q2",
@@ -226341,7 +226382,8 @@
     ],
     "answer": "B",
     "explanation": "亲近自然是欣赏和感受，而不是破坏，摘花会伤害植物，也让别人看不到美景。",
-    "verify": "\"小红，用感官欣赏，不破坏花草\""
+    "verify": "\"小红，用感官欣赏，不破坏花草\"",
+    "figure": "/assets/fig/cnd_p053_q2.webp"
   },
   {
     "id": "cnd_p053_q3",
@@ -226481,7 +226523,8 @@
     ],
     "answer": "C",
     "explanation": "受伤的小动物需要得到帮助，请大人协助救助是安全又合适的做法。",
-    "verify": "\"请爸爸妈妈或老师帮忙，想办法救助它\""
+    "verify": "\"请爸爸妈妈或老师帮忙，想办法救助它\"",
+    "figure": "/assets/fig/cnd_p054_q3.webp"
   },
   {
     "id": "cnd_p054_q4",
@@ -248454,7 +248497,8 @@
     ],
     "answer": "A",
     "explanation": "敌后军民开展地道战、地雷战、游击战。",
-    "verify": "\"地道战和地雷战\""
+    "verify": "\"地道战和地雷战\"",
+    "figure": "/assets/fig/cnh_j061_q3.webp"
   },
   {
     "id": "cnh_j061_q4",
@@ -252913,7 +252957,8 @@
     ],
     "answer": "D",
     "explanation": "大津巴布韦是南部非洲文明的代表。",
-    "verify": "\"大津巴布韦\""
+    "verify": "\"大津巴布韦\"",
+    "figure": "/assets/fig/cnh_j101_q2.webp"
   },
   {
     "id": "cnh_j101_q3",
@@ -262997,7 +263042,8 @@
     ],
     "answer": "A",
     "explanation": "水资源是绿洲的生命线，过度用水会使河流下游和植被衰退。",
-    "verify": "\"节约用水，保护绿洲生态\""
+    "verify": "\"节约用水，保护绿洲生态\"",
+    "figure": "/assets/fig/cng_j056_q4.webp"
   },
   {
     "id": "cng_j057_q1",
@@ -291188,7 +291234,8 @@
     ],
     "answer": "B",
     "explanation": "更定以后他才独往。俱绝是都消失了，所以不是热闹。",
-    "verify": "\"极静，连人和鸟的声音都没有了\""
+    "verify": "\"极静，连人和鸟的声音都没有了\"",
+    "figure": "/assets/fig/cnc_j139_q2.webp"
   },
   {
     "id": "cnc_j139_q3",
@@ -296984,7 +297031,8 @@
     ],
     "answer": "D",
     "explanation": "根一般长在土里，吸水并固定植物。",
-    "verify": "\"根\""
+    "verify": "\"根\"",
+    "figure": "/assets/fig/cns_p002_q1.webp"
   },
   {
     "id": "cns_p002_q2",
@@ -297012,7 +297060,8 @@
     ],
     "answer": "A",
     "explanation": "不认识的植物可能有毒，不能随便尝。",
-    "verify": "\"随便尝一尝叶子\""
+    "verify": "\"随便尝一尝叶子\"",
+    "figure": "/assets/fig/cns_p002_q2.webp"
   },
   {
     "id": "cns_p002_q3",
@@ -297040,7 +297089,8 @@
     ],
     "answer": "B",
     "explanation": "树干是大树的茎，连接根和枝叶。",
-    "verify": "\"茎\""
+    "verify": "\"茎\"",
+    "figure": "/assets/fig/cns_p002_q3.webp"
   },
   {
     "id": "cns_p002_q4",
@@ -299226,7 +299276,8 @@
     ],
     "answer": "B",
     "explanation": "蚂蚁会动、会吃东西，是动物。",
-    "verify": "\"蚂蚁\""
+    "verify": "\"蚂蚁\"",
+    "figure": "/assets/fig/cns_p024_q1.webp"
   },
   {
     "id": "cns_p024_q2",
@@ -299282,7 +299333,8 @@
     ],
     "answer": "D",
     "explanation": "金鱼用鳃在水中呼吸。",
-    "verify": "\"金鱼\""
+    "verify": "\"金鱼\"",
+    "figure": "/assets/fig/cns_p024_q3.webp"
   },
   {
     "id": "cns_p024_q4",
@@ -299758,7 +299810,8 @@
     ],
     "answer": "A",
     "explanation": "尖利的牙齿适合撕咬肉。",
-    "verify": "\"其他动物的肉\""
+    "verify": "\"其他动物的肉\"",
+    "figure": "/assets/fig/cns_p028_q4.webp"
   },
   {
     "id": "cns_p030_q1",
@@ -299898,7 +299951,8 @@
     ],
     "answer": "A",
     "explanation": "鸟用树枝、草等搭鸟巢。",
-    "verify": "\"鸟巢\""
+    "verify": "\"鸟巢\"",
+    "figure": "/assets/fig/cns_p031_q1.webp"
   },
   {
     "id": "cns_p031_q2",
@@ -300626,7 +300680,8 @@
     ],
     "answer": "B",
     "explanation": "植物生长需要阳光、水、空气和土壤。",
-    "verify": "\"阳光、水、空气和土壤\""
+    "verify": "\"阳光、水、空气和土壤\"",
+    "figure": "/assets/fig/cns_p038_q3.webp"
   },
   {
     "id": "cns_p038_q4",
@@ -306511,7 +306566,8 @@
     ],
     "answer": "A",
     "explanation": "鱼有脊椎；蚯蚓、蜗牛、蝴蝶没有。",
-    "verify": "\"鲫鱼\""
+    "verify": "\"鲫鱼\"",
+    "figure": "/assets/fig/cns_p087_q1.webp"
   },
   {
     "id": "cns_p087_q2",
@@ -306539,7 +306595,8 @@
     ],
     "answer": "B",
     "explanation": "鲸胎生、哺乳，属于哺乳动物。",
-    "verify": "\"鲸\""
+    "verify": "\"鲸\"",
+    "figure": "/assets/fig/cns_p087_q2.webp"
   },
   {
     "id": "cns_p087_q3",
@@ -306595,7 +306652,8 @@
     ],
     "answer": "D",
     "explanation": "分类要看主要特征，不是看会不会飞。",
-    "verify": "\"它胎生、用乳汁哺育幼崽，是哺乳动物\""
+    "verify": "\"它胎生、用乳汁哺育幼崽，是哺乳动物\"",
+    "figure": "/assets/fig/cns_p087_q4.webp"
   },
   {
     "id": "cns_p088_q1",
@@ -306651,7 +306709,8 @@
     ],
     "answer": "C",
     "explanation": "狗直接生出小狗，是胎生。",
-    "verify": "\"狗\""
+    "verify": "\"狗\"",
+    "figure": "/assets/fig/cns_p088_q2.webp"
   },
   {
     "id": "cns_p088_q3",
@@ -311529,7 +311588,8 @@
     ],
     "answer": "D",
     "explanation": "昆虫带着花粉飞到别的花上，帮助传粉。",
-    "verify": "\"帮助植物传粉\""
+    "verify": "\"帮助植物传粉\"",
+    "figure": "/assets/fig/cns_p123_q4.webp"
   },
   {
     "id": "cns_p124_q1",
@@ -311614,7 +311674,8 @@
     ],
     "answer": "D",
     "explanation": "番茄由子房发育而来，是果实。",
-    "verify": "\"番茄\""
+    "verify": "\"番茄\"",
+    "figure": "/assets/fig/cns_p124_q3.webp"
   },
   {
     "id": "cns_p124_q4",
@@ -311698,7 +311759,8 @@
     ],
     "answer": "D",
     "explanation": "钩刺挂在动物毛上被带走。",
-    "verify": "\"动物\""
+    "verify": "\"动物\"",
+    "figure": "/assets/fig/cns_p125_q2.webp"
   },
   {
     "id": "cns_p125_q3",
@@ -323334,7 +323396,8 @@
     ],
     "answer": "B",
     "explanation": "上小下大，重心低，更稳。",
-    "verify": "\"底部宽、顶部窄\""
+    "verify": "\"底部宽、顶部窄\"",
+    "figure": "/assets/fig/cns_p208_q1.webp"
   },
   {
     "id": "cns_p208_q2",
@@ -323418,7 +323481,8 @@
     ],
     "answer": "A",
     "explanation": "镂空结构减重并减少受风面积。",
-    "verify": "\"既轻又坚固，还能减少风的阻力\""
+    "verify": "\"既轻又坚固，还能减少风的阻力\"",
+    "figure": "/assets/fig/cns_p208_q4.webp"
   },
   {
     "id": "cns_p209_q1",
@@ -323782,7 +323846,8 @@
     ],
     "answer": "B",
     "explanation": "扩大底面和加斜撑能增加稳定性。",
-    "verify": "\"加宽底座，增加斜撑\""
+    "verify": "\"加宽底座，增加斜撑\"",
+    "figure": "/assets/fig/cns_p252_q1.webp"
   },
   {
     "id": "cns_p252_q2",
@@ -324118,7 +324183,8 @@
     ],
     "answer": "A",
     "explanation": "蕨类用孢子繁殖，不开花。",
-    "verify": "\"蕨类植物（如肾蕨）\""
+    "verify": "\"蕨类植物（如肾蕨）\"",
+    "figure": "/assets/fig/cns_p211_q1.webp"
   },
   {
     "id": "cns_p211_q2",
@@ -324146,7 +324212,8 @@
     ],
     "answer": "B",
     "explanation": "苔藓需要湿润的环境。",
-    "verify": "\"阴暗潮湿的地方\""
+    "verify": "\"阴暗潮湿的地方\"",
+    "figure": "/assets/fig/cns_p211_q2.webp"
   },
   {
     "id": "cns_p211_q3",
@@ -324174,7 +324241,8 @@
     ],
     "answer": "C",
     "explanation": "种子裸露的是裸子植物。",
-    "verify": "\"裸子植物\""
+    "verify": "\"裸子植物\"",
+    "figure": "/assets/fig/cns_p211_q3.webp"
   },
   {
     "id": "cns_p211_q4",
@@ -324258,7 +324326,8 @@
     ],
     "answer": "C",
     "explanation": "分类看主要特征。",
-    "verify": "\"鲸用肺呼吸、胎生哺乳\""
+    "verify": "\"鲸用肺呼吸、胎生哺乳\"",
+    "figure": "/assets/fig/cns_p212_q2.webp"
   },
   {
     "id": "cns_p212_q3",
@@ -324314,7 +324383,8 @@
     ],
     "answer": "A",
     "explanation": "蜥蜴体表有鳞片、用肺呼吸、在陆地产卵。",
-    "verify": "\"蜥蜴\""
+    "verify": "\"蜥蜴\"",
+    "figure": "/assets/fig/cns_p212_q4.webp"
   },
   {
     "id": "cns_p213_q1",
@@ -324566,7 +324636,8 @@
     ],
     "answer": "D",
     "explanation": "大熊猫是我国特有物种。",
-    "verify": "\"大熊猫\""
+    "verify": "\"大熊猫\"",
+    "figure": "/assets/fig/cns_p254_q1.webp"
   },
   {
     "id": "cns_p254_q2",
@@ -351287,7 +351358,8 @@
     ],
     "answer": "B",
     "explanation": "内流河的水不注入海洋，水体在陆地与大气之间循环，属于陆地内循环。",
-    "verify": "\"陆地内循环\""
+    "verify": "\"陆地内循环\"",
+    "figure": "/assets/fig/cng_h014_q3.webp"
   },
   {
     "id": "cng_h014_q4",
@@ -354548,7 +354620,8 @@
     ],
     "answer": "C",
     "explanation": "蔬菜、鲜花和鲜奶需要尽快进入市场，靠近城市可缩短运输时间、降低损耗。",
-    "verify": "\"产品易腐，不耐运输，靠近市场\""
+    "verify": "\"产品易腐，不耐运输，靠近市场\"",
+    "figure": "/assets/fig/cng_h044_q2.webp"
   },
   {
     "id": "cng_h044_q3",
@@ -355258,7 +355331,8 @@
     ],
     "answer": "C",
     "explanation": "冻土反复冻融会使路基变形，以桥代路能保护冻土并保证线路稳定。",
-    "verify": "\"减少对冻土扰动，防止路基变形\""
+    "verify": "\"减少对冻土扰动，防止路基变形\"",
+    "figure": "/assets/fig/cng_h050_q4.webp"
   },
   {
     "id": "cng_h051_q1",
@@ -355342,7 +355416,8 @@
     ],
     "answer": "C",
     "explanation": "公路机动灵活、可以门到门，适合短途和鲜活易腐货物。",
-    "verify": "\"公路运输\""
+    "verify": "\"公路运输\"",
+    "figure": "/assets/fig/cng_h051_q3.webp"
   },
   {
     "id": "cng_h051_q4",
@@ -368182,7 +368257,8 @@
     ],
     "answer": "C",
     "explanation": "杰斐逊起草宣言，宣告北美殖民地独立，并宣布人人生而平等。",
-    "verify": "\"托马斯·杰斐逊\""
+    "verify": "\"托马斯·杰斐逊\"",
+    "figure": "/assets/fig/cnh_h048_q2.webp"
   },
   {
     "id": "cnh_h048_q3",
@@ -371412,7 +371488,8 @@
     ],
     "answer": "D",
     "explanation": "格劳秀斯著有《战争与和平法》，为国际法奠定了基础。",
-    "verify": "\"格劳秀斯\""
+    "verify": "\"格劳秀斯\"",
+    "figure": "/assets/fig/cnh_h077_q2.webp"
   },
   {
     "id": "cnh_h077_q3",
@@ -386051,7 +386128,8 @@
     ],
     "answer": "A",
     "explanation": "随机取样和取多个样方的平均值，可以减小误差，避免人为选择的偏差。",
-    "verify": "\"随机选取多个样方，统计后取平均值\""
+    "verify": "\"随机选取多个样方，统计后取平均值\"",
+    "figure": "/assets/fig/cnb_h093_q3.webp"
   },
   {
     "id": "cnb_h093_q4",
@@ -386519,7 +386597,8 @@
     ],
     "answer": "D",
     "explanation": "不同高度的植物对光的需求和利用不同，光照是植物垂直分层的主要因素。",
-    "verify": "\"光照\""
+    "verify": "\"光照\"",
+    "figure": "/assets/fig/cnb_h098_q1.webp"
   },
   {
     "id": "cnb_h098_q2",
@@ -386547,7 +386626,8 @@
     ],
     "answer": "A",
     "explanation": "动物的分层与植物提供的栖息空间和食物条件有关。",
-    "verify": "\"不同高度的栖息空间和食物条件不同\""
+    "verify": "\"不同高度的栖息空间和食物条件不同\"",
+    "figure": "/assets/fig/cnb_h098_q2.webp"
   },
   {
     "id": "cnb_h098_q3",
@@ -386743,7 +386823,8 @@
     ],
     "answer": "B",
     "explanation": "荒漠降水稀少，生物具有耐旱特征，如叶片退化、茎肉质储水、动物夜出昼伏。",
-    "verify": "\"荒漠群落\""
+    "verify": "\"荒漠群落\"",
+    "figure": "/assets/fig/cnb_h100_q1.webp"
   },
   {
     "id": "cnb_h100_q2",
@@ -386799,7 +386880,8 @@
     ],
     "answer": "D",
     "explanation": "阴生植物叶绿体大而多、颜色深，能够吸收弱光，适应林下阴暗的环境。",
-    "verify": "\"叶片薄、叶绿体颗粒大且呈深绿色，能在弱光下进行光合作用\""
+    "verify": "\"叶片薄、叶绿体颗粒大且呈深绿色，能在弱光下进行光合作用\"",
+    "figure": "/assets/fig/cnb_h100_q3.webp"
   },
   {
     "id": "cnb_h100_q4",
@@ -387522,7 +387604,8 @@
     ],
     "answer": "D",
     "explanation": "难降解的有毒物质被生物吸收后无法排出，随着食物链逐级积累，高营养级生物体内浓度最高。",
-    "verify": "\"汞难以被分解或排出，沿食物链在高营养级生物体内逐级富集\""
+    "verify": "\"汞难以被分解或排出，沿食物链在高营养级生物体内逐级富集\"",
+    "figure": "/assets/fig/cnb_h107_q4.webp"
   },
   {
     "id": "cnb_h108_q1",
@@ -387634,7 +387717,8 @@
     ],
     "answer": "A",
     "explanation": "声音属于物理信息，用天敌的叫声使害鸟回避，是控制有害动物的生物防治方法之一。",
-    "verify": "\"利用物理信息（声音）调节种间关系，对有害动物进行生物防治\""
+    "verify": "\"利用物理信息（声音）调节种间关系，对有害动物进行生物防治\"",
+    "figure": "/assets/fig/cnb_h108_q4.webp"
   },
   {
     "id": "cnb_h109_q1",
@@ -388082,7 +388166,8 @@
     ],
     "answer": "A",
     "explanation": "有效选择生物组分并合理布设，创造有利于生物生长的条件，使系统能自我维持，体现自生原理。",
-    "verify": "\"自生\""
+    "verify": "\"自生\"",
+    "figure": "/assets/fig/cnb_h112_q4.webp"
   },
   {
     "id": "cnb_h113_q1",
